@@ -1,4 +1,4 @@
-# CodeAlpha_Bioinformatics_Task3
+# CodeAlpha_Bioinformatics_Task3_Protein_Structure_Analysis
 Protein Structure Prediction and Structural Analysis of Human EGFR using AlphaFold Database and PyMOL.
 
 # Protein Structure Prediction and Analysis of Human EGFR
